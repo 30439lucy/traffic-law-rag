@@ -1,6 +1,6 @@
 # 道路交通法規問答系統（RAG ＋ Tool Use）
 
-以 LangChain + Chroma + Ollama 建置的《道路交通管理處罰條例》問答系統。
+以 LangChain + Chroma + Ollama 建置的《道路交通管理處罰條例》問答系統。  
 使用者用一般口語發問，系統先從法規中找出相關條文，再交給 LLM 根據條文回答，並附上條號。
 
 ## 主要結果
